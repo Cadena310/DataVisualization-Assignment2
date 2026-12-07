@@ -3,8 +3,6 @@
 
 > Data Visualization. US newspaper circulation from 1945 to 2022, processed and drawn with plain JavaScript and no charting library. The data is cleaned with `map`, `filter` and `forEach` (no loops): two years are dropped, actual and estimated values are merged, and a weekday/Sunday average is added. The result is shown as an HTML table and as horizontal and vertical bar charts built from SVG `<rect>` elements.
 
-<img src="images/horizontal-bar-chart.png" alt="Horizontal bar chart of average newspaper circulation, 1945-2022" height="320"> <img src="images/vertical-bar-chart.png" alt="Vertical bar chart of average newspaper circulation, 1945-2022" height="320">
-
 **Installation**
 ---
 1. `git clone https://github.com/Cadena310/DataVisualization-Assignment2.git`
@@ -132,6 +130,10 @@ htl.html`<svg width="${svgWidth}" height=${svgHeight}>
 </svg>`
 ```
 
+![Horizontal bar chart of average newspaper circulation, 1945-2022](images/horizontal-bar-chart.png)
+
+*Part 2 - Horizontal bar chart of average daily circulation, 1945 (top) to 2022 (bottom)*
+
 ### Part 3 - Vertical bar chart (SVG)
 **Goal:** the same data in a 600×400 SVG, with years along the bottom and bars growing upward.
 
@@ -175,6 +177,10 @@ htl.html`<svg width="${svgWidth_V}" height=${svgHeight_V}>
   <text text-anchor="end" x="600" y="395" font-size="15">${yearsMax}</text>
 </svg>`
 ```
+
+![Vertical bar chart of average newspaper circulation, 1945-2022](images/vertical-bar-chart.png)
+
+*Part 3 - Vertical bar chart of the same data, 1945 (left) to 2022 (right)*
 
 **Data**
 ---
